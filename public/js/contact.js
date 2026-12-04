@@ -3,7 +3,7 @@ const statusEl = document.getElementById('form-status');
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
-  if (form.elements.website.value.trim() !== '') {
+  if (form.elements.website.value.trim() !== "") {
   return;
 }
 
