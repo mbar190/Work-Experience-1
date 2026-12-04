@@ -3,6 +3,9 @@ const statusEl = document.getElementById('form-status');
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
+  if (form.elements.website.value.trim() !== '') {
+  return;
+}
 
   const button = form.querySelector('button[type="submit"]');
   button.disabled = true;
