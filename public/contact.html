@@ -37,16 +37,21 @@
     <section class="section">
       <div class="container contact-layout">
         <form class="contact-form" id="contact-form" action="/contact" method="post">
-          <label for="name">Your name</label>
+          <label for="name">Your Name</label>
           <input type="text" id="name" name="name" required>
 
-          <label for="email">Email address</label>
+          <label for="email">Email Address</label>
           <input type="email" id="email" name="email" required>
 
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
 
-          <button class="btn" type="submit">Send message</button>
+          <div hidden>
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="website"
+              tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn" type="submit">Send Message</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>
 
@@ -57,7 +62,7 @@
           <p>0117 496 0382<br>Monday to Friday, 9am to 5:30pm</p>
           <h3>Office</h3>
           <p>Calico Media Ltd<br>4 Cheese Lane<br>Bristol BS2 0JJ</p>
-          <h3>Existing customers</h3>
+          <h3>Existing Customers</h3>
           <p>Log in to Calico and use the chat button for the fastest reply.</p>
         </aside>
       </div>
